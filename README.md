@@ -15,7 +15,7 @@ A clean, modern and responsive to-do list web app to help you stay organized and
 ![Screenshot](assets/light-mode.png)
 ![Screenshot](assets/dark-mode.png) 
 
-🔗 **Live Demo:** [Click here to try the app](https://uzairsolangi.github.io/todo-app/)
+🔗 **Live Demo:** [Click here to try the app](https://fatyma.github.io/todo-app/)
 
 🚀 Getting Started
 
@@ -42,8 +42,8 @@ todo-app/
     ├── light-mode.png
 
 🙋‍♂️ Author
-Allah Dino/Uzair
-📎[GitHub Profile](https://github.com/uzairsolangi)
+Fatyma Idrees
+📎[GitHub Profile](https://github.com/fatymaidrees)
 
 📃 License
 This project is open source and available under the [MIT License](LICENSE).
